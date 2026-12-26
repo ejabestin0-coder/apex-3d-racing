@@ -1,0 +1,17 @@
+{
+  "name": "apex-fullstack-3d-racing",
+  "version": "1.0.0",
+  "description": "Full-stack 3D open-world and Grand Prix racing game with real-time Socket.IO multiplayer and persistent leaderboard.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
