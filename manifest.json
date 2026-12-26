@@ -1,0 +1,10 @@
+{
+  "name": "APEX 3D Racing",
+  "short_name": "APEX",
+  "description": "3D open-world city and coastal Grand Prix racing game with real-time multiplayer.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#070b14",
+  "theme_color": "#070b14"
+}
